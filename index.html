@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Vesper Hollow — A Pop-Up Book</title>
+    <meta name="description" content="An original 3D pop-up book built with three.js." />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="stage" aria-label="A 3D pop-up book. Click a page to turn it."></canvas>
+      <div class="vignette" aria-hidden="true"></div>
+      <header class="masthead">
+        <h1>Vesper Hollow</h1>
+        <p>A pop-up book in three scenes</p>
+      </header>
+      <nav class="pager" aria-label="Pages">
+        <button id="prev" type="button" aria-label="Previous page">‹</button>
+        <div class="dots" id="dots" role="tablist"></div>
+        <button id="next" type="button" aria-label="Next page">›</button>
+      </nav>
+      <p class="hint" id="hint">Click a page to turn it · Drag to look around · Scroll to zoom</p>
+      <div id="loading" role="status">Opening the book…</div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
